@@ -28,6 +28,6 @@
 
 # Annexes 
 * Support TI (sera fourni ultérieurement par Elsa)
-* Configuration Eclipse Github
+* 
 * Mettre en place un GitWiki (j'ai créé qqs pages wiki sur le repository si vous voulez voir)
 * Choisir un IDE (Eclipse / InteliJ / Visual Studio, il y en a sans doute d'autres mais je n’ai jamais utilisé ou vu)
